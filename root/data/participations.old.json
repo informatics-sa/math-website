@@ -2038,5 +2038,22 @@
             "abdullah_alamer": [7, 2, 0, 7, 2, 0],
             "faris_alkanhal": [7, 1, 0, 6, 2, 0]
         }
+    },
+    {
+        "name": "amo",
+        "year": 2026,
+        "start": "2026-11-24",
+        "end": "2026-11-24",
+        "country": "sa",
+        "website": null,
+        "online": true,
+        "participants": {
+            "abdullah_alamer": null,
+            "faris_alkanhal": null,
+            "arar_alajmi": null,
+            "mohammed_shaiban": null,
+            "ali_alhussain": null,
+            "hussain_alomran": null
+        }
     }
 ] 
