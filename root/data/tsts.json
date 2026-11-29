@@ -1,7 +1,14 @@
 {
     "2026": {
         "imo": {
-            "exams": ["2026_IMO_day_1","2026_IMO_day_2", "2026_IMO_day_3", "2026_IMO_day_4"]
+            "exams": {
+                "2026_IMO_online_training": 0.10,
+                "2026_IMO_pre_tst": 0.20,
+                "2026_IMO_day_1": 0.175,
+                "2026_IMO_day_2": 0.175,
+                "2026_IMO_day_3": 0.175,
+                "2026_IMO_day_4": 0.175
+            }
         }
     },
     "2025": {
