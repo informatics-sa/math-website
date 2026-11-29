@@ -1,11 +1,58 @@
 {
+	"2026_IMO_pre_tst": {
+        "id": "2026_IMO_pre_tst",
+        "name": "TST 2026 Previous TSTs",
+		"arname": "TST 2026 Previous TSTs",
+		"enname": "TST 2026 Previous TSTs",
+        "date": "2026-01-01",
+        "participants": {
+            "abdulsalam_alsulami":[105],
+            "abdulelah_assaggaf":[88],
+            "abdullah_alamer":[61],
+            "faris_alkanhal":[76.76],
+            "yosuf_bakheet": [24],
+            "elyas_alfaraj":[41],
+            "yousif_alkhalawi":[41],
+            "mohammed_shaiban": [39],
+            "arar_alajmi":[44],
+            "mohammed_alhassan":[65.57],   
+            "ali_alhussain":[64.85],
+            "yasir_habibullah":[43],
+            "abdarahman_mansour":[24],
+            "belal_alhejaili":[23]
+        },
+        "problems": ["Previous TSTs"]
+    },
+	"2026_IMO_online_training": {
+        "id": "2026_IMO_online_training",
+        "name": "TST 2026 Online Training",
+		"arname": "TST 2026 Online Training",
+		"enname": "TST 2026 Online Training",
+        "date": "2026-01-01",
+        "participants": {
+            "abdulsalam_alsulami":[14],
+            "abdulelah_assaggaf":[21],
+            "abdullah_alamer":[18],
+            "faris_alkanhal":[25.2],
+            "yosuf_bakheet": [14],
+            "elyas_alfaraj":[16],
+            "yousif_alkhalawi":[19],
+            "mohammed_shaiban": [24],
+            "arar_alajmi":[26],
+            "mohammed_alhassan":[19.6],   
+            "ali_alhussain":[21],
+            "yasir_habibullah":[24],
+            "abdarahman_mansour":[17],
+            "belal_alhejaili":[20]
+        },
+        "problems": ["Online Training"]
+    },
     "2026_IMO_Cancelled_day_1": {
         "id": "2026_IMO_Cancelled_day_1",
 		"name": "TST 2026 Cancelled Day 1",
 		"arname": "TST 2026 Cancelled Day 1",
 		"enname": "TST 2026 Cancelled Day 1",
         "date": "2026-03-28",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "abdulsalam_alsulami":[7,7,1],
             "abdulelah_assaggaf":[7,7,1],
@@ -31,7 +78,6 @@
 		"arname": "TST 2026 Day 1",
 		"enname": "TST 2026 Day 1",
         "date": "2026-04-02",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
              "abdulsalam_alsulami":[7,7,1],
             "abdulelah_assaggaf":[7,7,1],
@@ -57,7 +103,6 @@
 		"arname": "TST 2026 Day 2",
 		"enname": "TST 2026 Day 2",
         "date": "2026-03-29",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "abdulsalam_alsulami":[7,5,0],
             "abdulelah_assaggaf":[7,6,0],
@@ -83,7 +128,6 @@
 		"arname": "TST 2026 Day 3",
 		"enname": "TST 2026 Day 3",
         "date": "2026-03-31",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "abdulsalam_alsulami":[7,7,2],
             "abdulelah_assaggaf":[7,7,0],
@@ -109,7 +153,6 @@
 		"arname": "TST 2026 Day 4",
 		"enname": "TST 2026 Day 4",
         "date": "2026-04-01",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "abdulsalam_alsulami":[6,7,0],
             "abdulelah_assaggaf":[7,2,0],
@@ -135,7 +178,6 @@
 		"arname": "TST 2025 Day 1",
 		"enname": "TST 2025 Day 1",
         "date": "2025-02-18",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "yosuf_bakheet": [2,7,0],
             "ahmed_alkhalawi":[4,1,0],
@@ -157,7 +199,6 @@
 		"arname": "TST 2025 Day 2",
 		"enname": "TST 2025 Day 2",
         "date": "2025-02-19",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "yosuf_bakheet": [7,2,1],
             "ahmed_alkhalawi":[6,4,2],
@@ -179,7 +220,6 @@
 		"arname": "TST 2025 Day 3",
 		"enname": "TST 2025 Day 3",
         "date": "2025-02-22",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "yosuf_bakheet": [7,7,0],
             "ahmed_alkhalawi":[7,4,0],
@@ -201,7 +241,6 @@
 		"arname": "TST 2025 Day 4",
 		"enname": "TST 2025 Day 4",
         "date": "2025-02-23",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "yosuf_bakheet": [1,3,0],
             "ahmed_alkhalawi":[1,7,0],
@@ -223,7 +262,6 @@
 		"arname": "TST 2024 Day 1",
 		"enname": "TST 2024 Day 1",
         "date": "2024-02-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "hadi_alaithan": [7,7,5],
             "muath_alqahtani":[7,3,0],
@@ -244,7 +282,6 @@
 		"arname": "TST 2024 Day 2",
 		"enname": "TST 2024 Day 2",
         "date": "2024-02-27",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "hadi_alaithan": [7,0,4],
             "muath_alqahtani":[7,1,2],
@@ -265,7 +302,6 @@
 		"arname": "TST 2024 Day 3",
 		"enname": "TST 2024 Day 3",
         "date": "2024-03-02",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "hadi_alaithan": [7,7,7],
             "muath_alqahtani":[7,7,0],
@@ -286,7 +322,6 @@
 		"arname": "TST 2024 Day 4",
 		"enname": "TST 2024 Day 4",
         "date": "2024-03-03",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "hadi_alaithan": [7,4,0],
             "muath_alqahtani":[5,7,0],
@@ -307,7 +342,6 @@
 		"arname": "TST 2023 Day 1",
 		"enname": "TST 2023 Day 1",
         "date": "2023-03-01",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "hadi_alaithan": [7,7,2],
             "ali_alramadan":[7,7,4],
@@ -329,7 +363,6 @@
 		"arname": "TST 2023 Day 2",
 		"enname": "TST 2023 Day 2",
         "date": "2023-03-02",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "hadi_alaithan": [7,7,0],
             "ali_alramadan":[7,2,0],
@@ -351,7 +384,6 @@
 		"arname": "TST 2023 Day 3",
 		"enname": "TST 2023 Day 3",
         "date": "2023-03-04",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "hadi_alaithan": [7,3,5],
             "ali_alramadan":[7,6,3],
@@ -373,7 +405,6 @@
 		"arname": "TST 2023 Day 4",
 		"enname": "TST 2023 Day 4",
         "date": "2023-03-05",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "hadi_alaithan": [7,0,3],
             "ali_alramadan":[7,0,0],
@@ -395,7 +426,6 @@
 		"arname": "TST 2022 Day 1",
 		"enname": "TST 2022 Day 1",
         "date": "2022-05-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "marwan_alkhayat": [7,7,1],
             "ali_alramadan":[7,7,0],
@@ -424,7 +454,6 @@
 		"arname": "TST 2022 Day 2",
 		"enname": "TST 2022 Day 2",
         "date": "2022-05-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "marwan_alkhayat": [7,7,0],
             "ali_alramadan":[7,5,0],
@@ -453,7 +482,6 @@
 		"arname": "TST 2022 Day 3",
 		"enname": "TST 2022 Day 3",
         "date": "2022-05-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "marwan_alkhayat": [7,0,0],
             "ali_alramadan":[7,0,0],
@@ -482,7 +510,6 @@
 		"arname": "TST 2022 Day 4",
 		"enname": "TST 2022 Day 4",
         "date": "2022-05-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "marwan_alkhayat": [7,7,7],
             "ali_alramadan":[6,7,6],
@@ -511,7 +538,6 @@
 		"arname": "TST 2021 Day 1",
 		"enname": "TST 2021 Day 1",
         "date": "2021-05-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "marwan_alkhayat": [7,7,0],
             "hamzah_alshaikhi":[7,7,7],
@@ -543,7 +569,6 @@
 		"arname": "TST 2021 Day 2",
 		"enname": "TST 2021 Day 2",
         "date": "2021-05-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "marwan_alkhayat": [7,7,6],
             "hamzah_alshaikhi":[7,7,0],
@@ -575,7 +600,6 @@
 		"arname": "TST 2021 Day 3",
 		"enname": "TST 2021 Day 3",
         "date": "2021-05-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "marwan_alkhayat": [7,7,0],
             "hamzah_alshaikhi":[6,5,0],
@@ -607,7 +631,6 @@
 		"arname": "TST 2021 Day 4",
 		"enname": "TST 2021 Day 4",
         "date": "2021-05-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "marwan_alkhayat": [7,4,0],
             "hamzah_alshaikhi":[6,0,2],
@@ -639,7 +662,6 @@
 		"arname": "Pre IMO TST 2020",
 		"enname": "Pre IMO TST 2020",
         "date": "2020-05-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "hamzah_alshaikhi":[16],
             "mohammed_alshehri":[11.45],
@@ -654,8 +676,6 @@
             "khalid_aljabri":[7.75],
             "abdulrahman_nassief":[13.35],
             "abdulrahman_alahmadi":[6.46]
-            
-            
         },
         "problems": ["Pre TST After Scaled To 16%"]
     },
@@ -665,7 +685,6 @@
 		"arname": "TST 2020 Day 1",
 		"enname": "TST 2020 Day 1",
         "date": "2020-05-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "hamzah_alshaikhi":[2,7,1],
             "mohammed_alshehri":[7,0,2],
@@ -715,7 +734,6 @@
 		"arname": "TST 2020 Day 3",
 		"enname": "TST 2020 Day 3",
         "date": "2020-05-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "hamzah_alshaikhi":[7,0,7],
             "mohammed_alshehri":[7,1,0],
@@ -740,7 +758,6 @@
 		"arname": "TST 2020 Day 4",
 		"enname": "TST 2020 Day 4",
         "date": "2020-05-26",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "hamzah_alshaikhi":[7,0,0],
             "mohammed_alshehri":[7,7,0],
@@ -765,7 +782,6 @@
 		"arname": "TST 2025 Day 1",
 		"enname": "TST 2025 Day 1",
         "date": "2025-05-18",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "abdullah_alamer":[10,10,10,10],
             "abdulelah_assaggaf":[10,10,10,10],
@@ -792,7 +808,6 @@
 		"arname": "TST 2025 Day 2",
 		"enname": "TST 2025 Day 2",
         "date": "2025-05-19",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "abdullah_alamer":[10,10,10,10],
             "abdulelah_assaggaf":[10,10,10,10],
@@ -819,7 +834,6 @@
 		"arname": "TST 2024 Day 1",
 		"enname": "TST 2024 Day 1",
         "date": "2024-02-17",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "abdullah_alamer":[4,9,10,10],
             "mohammed_shaiban": [3,9,3,10],
@@ -840,7 +854,6 @@
 		"arname": "TST 2024 Day 2",
 		"enname": "TST 2024 Day 2",
         "date": "2024-02-18",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "abdullah_alamer":[10,4,10,0],
             "mohammed_shaiban": [10,4,10,0],
@@ -861,7 +874,6 @@
 		"arname": "TST 2023 Day 1",
 		"enname": "TST 2023 Day 1",
         "date": "2023-02-17",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "ahmed_alshehri":[10,10,10,10],
             "mohammed_alsaeed":[10,10,10,10],
@@ -885,7 +897,6 @@
 		"arname": "TST 2023 Day 2",
 		"enname": "TST 2023 Day 2",
         "date": "2023-02-18",
-        "url": "https://arena.petlja.org/en/competition/2025-05-26-tst-upsolve",
         "participants": {
             "ahmed_alshehri":[10,10,10,10],
             "mohammed_alsaeed":[10,10,10,10],
