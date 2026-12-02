@@ -1270,10 +1270,10 @@
     },
     {
         "name": "amo",
-        "year": 2021,
-        "start": "2021-12-21",
-        "end": "2021-12-26",
-        "country": "sa",
+        "year": 2020,
+        "start": "2020-12-21",
+        "end": "2020-12-26",
+        "country": "eg",
         "website": null,
         "participants": {
             "hamzah_alshaikhi": "gold",
@@ -2048,12 +2048,12 @@
         "website": null,
         "online": true,
         "participants": {
-            "abdullah_alamer": null,
-            "faris_alkanhal": null,
-            "arar_alajmi": null,
-            "mohammed_shaiban": null,
-            "ali_alhussain": null,
-            "hussain_alomran": null
+            "abdullah_alamer": "gold",
+            "faris_alkanhal": "gold",
+            "arar_alajmi": "gold",
+            "mohammed_shaiban": "gold",
+            "ali_alhussain": "gold",
+            "hussain_alomran": "silver"
         }
     }
 ] 
